@@ -3,15 +3,16 @@ package com.springweb.web_application.service;
 import com.springweb.web_application.model.Product;
 import org.springframework.stereotype.Service;
 
+import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
 @Service
 public class ProductService
 {
-    List<Product> products = Arrays.asList(
+    List<Product> products = new ArrayList<>(Arrays.asList(
             new Product(101,"Mi NoteBooke",45000),
-            new Product(102,"Sumsung Tab A7",34000));
+            new Product(102,"Sumsung Tab A7",34000)));
 
     public List<Product> getProducts()
     {
