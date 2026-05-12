@@ -27,4 +27,15 @@ public class ProductController
         System.out.println(prod);
         service.addProduct(prod);
     }
+
+    @PutMapping("/products")
+    public void updateProduct(@RequestBody Product prod) {
+        System.out.println("in here update..");
+        service.updateProduct(prod);
+    }
+
+    @DeleteMapping("/products/{proId}")
+    public void deleteProduct(@PathVariable int proId) {
+        service.deleteProduct(proId);
+    }
 }
